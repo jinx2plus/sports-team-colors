@@ -1,4 +1,19 @@
 # Sports Team Colors
+
+[한국어](#korean) · [English](#english)
+
+<a id="korean"></a>
+## 프로젝트 소개
+
+NBA·NFL·MLB·EPL 팀의 색상 팔레트와 로고 참조를 정리한 데이터 시각화 자료입니다. 리그별 JSON 데이터와 차트 적용 예시를 제공합니다.
+
+<a id="english"></a>
+## Project Overview
+
+A data visualization resource with color palettes and logo references for NBA, NFL, MLB, and EPL teams. It includes league-specific JSON data and examples of how to apply the palettes to charts.
+
+---
+
 데이터 시각화를 할 때 색조합을 어떻게 해야할지 항상 고민이어서 이미 스포츠팀들이 막대한 예산을 쏟은 색들을 사용하는 것이 더 효율적이라는 생각하에 프로팀들의 색 조합을 그대로 가져왔습니다. 
 A data-driven project providing comprehensive color schemes (up to 4 colors per team) and high-quality logos for NBA, NFL, MLB, and EPL teams.
 
